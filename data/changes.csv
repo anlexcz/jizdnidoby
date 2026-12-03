@@ -1,0 +1,3 @@
+detected_on,date,line,direction_id,stop_a_id,stop_a_name,stop_b_id,stop_b_name,hour,old_s,new_s,diff_s,kind
+2026-12-03,2026-12-03,95,0,U118Z1P,Flora,U516Z1P,Olšanské náměstí,,,,,segment_added
+2026-12-03,2026-12-03,95,0,U515Z1P,Olšanské hřbitovy,U118Z1P,Flora,,,,,segment_added
