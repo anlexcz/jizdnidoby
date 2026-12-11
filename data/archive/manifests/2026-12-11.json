@@ -1,0 +1,27 @@
+{
+  "downloaded_at_utc": "2026-12-11T21:24:04+00:00",
+  "feed_hash_sha256": "2c6dca3649d5c58c2b72074f9576b6273b4091a203af9c833001d2f0ca76433e",
+  "feed_info": {},
+  "observed_on": "2026-12-11",
+  "schema_version": 1,
+  "service_date_from": "2026-12-11",
+  "service_date_to": "2026-12-24",
+  "service_dates": {
+    "2026-12-11": "dd7069ccaa3f4f6d441c3483",
+    "2026-12-12": "4e0ef160388d4e79e4685443",
+    "2026-12-13": "4e0ef160388d4e79e4685443",
+    "2026-12-14": "dd7069ccaa3f4f6d441c3483",
+    "2026-12-15": "dd7069ccaa3f4f6d441c3483",
+    "2026-12-16": "dd7069ccaa3f4f6d441c3483",
+    "2026-12-17": "dd7069ccaa3f4f6d441c3483",
+    "2026-12-18": "0948251df46e023d15a9bffe",
+    "2026-12-19": "53758cc2eaf5fd28de65d16b",
+    "2026-12-20": "53758cc2eaf5fd28de65d16b",
+    "2026-12-21": "011d0a072aa127fa1f63f77c",
+    "2026-12-22": "011d0a072aa127fa1f63f77c",
+    "2026-12-23": "8af2a7b934f4ab8613305e54",
+    "2026-12-24": "abf60a9c58fc18cea8f4dbe4"
+  },
+  "source_url": "https://data.pid.cz/PID_GTFS.zip",
+  "unique_snapshot_count": 7
+}
